@@ -114,8 +114,8 @@ function onSubmitphoto(eve) {
             let res = JSON.parse(xhr.response);
             console.log(res);
 
-            showToast('Post Added Successfully - QA', 'success');
-            photoForm.reset();
+         showToast('Post Added Successfully - DEV', 'success');
+         photoForm.reset();
 
             let col = document.createElement('div');
 
@@ -171,9 +171,9 @@ function onEdit(ele) {
             console.log(photoobj);
 
             // show image
-            addphotobtn.classList.add('d-none');
-            updatephotobtn.classList.remove('d-none');
-            console.log('QA change');
+            addphotobtn.classList.remove('d-none');
+            updatephotobtn.classList.add('d-none');
+            console.log('DEV change');
 
             showToast('Post EDITED Successfully!!!!', 'warning');
         }
