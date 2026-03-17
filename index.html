@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHOTO CARD WITH XHR</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: chocolate;
+        }
+
+        form {
+            color: red;
+
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .text-center {
+            font-size: 35px;
+            padding: 18px;
+            font-style: normal;
+            color: rgb(8, 234, 113);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- FORM SECTION -->
+    <div class="container mt-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-6">
+
+                <div class="card">
+
+                    <div class="card-header bg-primary text-white text-center">
+                        <h3>Photo Card</h3>
+                    </div>
+
+                    <div class="card-body">
+
+                        <form id="photoForm">
+
+                            <!-- TITLE -->
+                            <div class="mb-3">
+                                <label class="fw-bold">TITLE*</label>
+                                <input type="text" id="title" class="form-control" placeholder="Enter Photo Title"
+                                    required>
+                            </div>
+
+                            <!-- IMAGE URL -->
+                            <div class="mb-3">
+                                <label class="fw-bold">Photo Image URL*</label>
+                                <input type="text" id="photoImg" class="form-control" placeholder="Enter Image URL">
+
+                            </div>
+
+                            <!-- ALBUM ID -->
+                            <div class="mb-3">
+                                <label class="fw-bold">ALBUM ID*</label>
+
+                                <select id="albumId" class="form-select" required>
+
+                                    <option value="">Select Album</option>
+                                    <option value="1">Album 1</option>
+                                    <option value="2">Album 2</option>
+                                    <option value="3">Album 3</option>
+                                    <option value="4">Album 4</option>
+                                    <option value="5">Album 5</option>
+                                    <option value="6">Album 6</option>
+                                    <option value="7">Album 7</option>
+                                    <option value="8">Album 8</option>
+                                    <option value="9">Album 9</option>
+
+                                </select>
+                            </div>
+
+                            <!-- BUTTONS -->
+                            <div class="d-grid gap-2">
+
+                                <button type="submit" id="addphotobtn" class="btn btn-primary">
+                                    ADD PHOTO
+                                </button>
+
+                                <button type="button" id="updatephotobtn" class="btn btn-warning d-none">
+                                    UPDATE PHOTO
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- PHOTO CARD CONTAINER -->
+    <div class="container mt-5">
+        <div class="row" id="photoContainer">
+
+            <!-- Cards will load here dynamically from JS -->
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+
+</html>
